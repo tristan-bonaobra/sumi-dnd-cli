@@ -35,5 +35,8 @@ dev = [
 [tool.deptry]
 known_first_party = ["dnd_cli"]
 
+[tool.uv.build-backend]
+module-name = "dnd_cli"
+
 [tool.deptry.per_rule_ignores]
 DEP002 = ["psycopg2", "tabulate"]
