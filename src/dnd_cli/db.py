@@ -1,33 +1,20 @@
-import os
-import sys
-from pathlib import Path
-from dotenv import load_dotenv
 from sqlalchemy import create_engine
-from sqlalchemy.engine import URL
 
-# Finding .env depends on whether we're a .py file hiding in a subpackage or a .exe file sitting alone in dist/
-if getattr(sys, 'frozen', False):
-    base_dir = Path(sys._MEIPASS)
-else:
-    base_dir = Path(__file__).parent
+# Surprise! Hardcoded link! Don't worry, I thought this through.
+# See sumi-dnd-ingest for readonly role privileges.
+OFFICIAL_READONLY = "postgresql://readonly:b7597730b8f4107acfd7db7dec9ba6d8@ep-weathered-mountain-b3chjyq0-pooler.c-4.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
 
-env_path = base_dir / ".env"
-load_dotenv(env_path)
+print("Leave blank to connect to the official database.")
 
-db_url = URL.create(
-    drivername="postgresql+psycopg2",
-    username=os.getenv("DB_USER"),
-    password=os.getenv("DB_PASSWORD"),
-    host=os.getenv("DB_HOST"),
-    port=int(os.getenv("DB_PORT", 5432)),
-    database=os.getenv("DB_NAME"),
-    query={
-        "sslmode": "require",
-        "channel_binding": "require"
-    }
-)
+database_url = input("Enter Database URL: ")
+if not database_url.strip(): database_url = OFFICIAL_READONLY
 
-engine = create_engine(db_url)
+print()
 
 def get_engine():
+    engine = create_engine(
+        database_url,
+        pool_pre_ping=True,
+        pool_recycle=300,
+    )
     return engine
