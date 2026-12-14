@@ -81,7 +81,11 @@ def wrap_text(val, width=30):
     return "\n".join(textwrap.wrap(val, width=width))
 
 def main():
-    print(f"Realms Unknown search interface\nExample cmd: 'class:blade_dancer target:single effect:damage'")
+    print(
+        f"sumi-dnd-cli"
+        f"\nBackend for the Realms Unknown skill database."
+        f"\nExample cmd: 'class:berserker target:single effect:damage'"
+    )
 
     while True:
         cmd = input("> ")
