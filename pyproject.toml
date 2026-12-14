@@ -1,7 +1,7 @@
 [project]
-name = "dnd-app"
-version = "0"
-description = "Search interface layer for Realms Unknown."
+name = "sumi-dnd-cli"
+version = "v1.0.2"
+description = "Frontend for the Realms Unknown skill database."
 readme = "README.md"
 authors = [
     { name = "Tristan Bonaobra", email = "316808543+tristan-bonaobra@users.noreply.github.com" }
@@ -18,7 +18,7 @@ dependencies = [
 ]
 
 [project.scripts]
-dnd-app = "dnd_ingest:main"
+sumi-dnd-cli = "dnd_cli:main"
 
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
@@ -33,7 +33,7 @@ dev = [
 ]
 
 [tool.deptry]
-known_first_party = ["dnd_ingest", "dnd_app"]
+known_first_party = ["dnd_cli"]
 
 [tool.deptry.per_rule_ignores]
 DEP002 = ["psycopg2", "tabulate"]
