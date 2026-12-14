@@ -1,2 +1,5 @@
-def bruh():
-    print("Realms Unknown: App")
+from .main import main
+
+__all__ = [
+    "main",
+]
