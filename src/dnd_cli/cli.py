@@ -83,7 +83,7 @@ def wrap_text(val, width=30):
 def launch_cli():
     print(
         f"sumi-dnd-cli"
-        f"\nBackend for the Realms Unknown skill database."
+        f"\nFrontend for the Realms Unknown skill database."
         f"\nExample cmd: 'class:berserker target:single effect:damage'"
         f"\n"
     )
