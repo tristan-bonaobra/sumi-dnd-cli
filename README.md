@@ -2,13 +2,15 @@
 
 # sumi-dnd-cli
 
-`sumi-dnd-cli` is the frontend for the Realms Unknown skill database. It is part of the Sumi-DND project, a Canva-to-query, end-to-end pipeline for Realms Unknown. It is powered by controlled AI vision and structured LLM outputs.
+`sumi-dnd-cli` is the frontend for the Realms Unknown skill database. It is part of the Sumi-DND project, a Canva-to-query, end-to-end pipeline for Realms Unknown.
 
-This pipeline aims to answer player questions such as:
+The pipeline is powered by controlled AI vision and structured LLM outputs and aims to answer the following player questions:
 
 1. Where does this keyword appear?
 2. Of all the skills in the campaign, is there one with a combination of these effects?
 3. Of all the skills with this effect, which one might suit my playstyle best?
+
+This part of the pipeline saves users from typing long and tricky SQL queries by abstracting the process into prefixed search.
 
 ## Links
 
