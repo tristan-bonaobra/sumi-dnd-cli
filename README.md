@@ -10,6 +10,8 @@ This pipeline aims to answer player questions such as:
 2. Of all the skills in the campaign, is there one with a combination of these effects?
 3. Of all the skills with this effect, which one might suit my playstyle best?
 
+## Links
+
 | Subject | List |
 | :--- | :---|
 | Sumi-DND | [sumi-dnd-ingest](https://github.com/tristan-bonaobra/sumi-dnd-ingest) • [sumi-dnd-cli](https://github.com/tristan-bonaobra/sumi-dnd-cli) • [Realms Unknown](https://canva.link/8db9uozl15hiybu) |
